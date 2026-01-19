@@ -23,7 +23,7 @@ index.js -> route -> middleware valition (if needed) -> controller -> service ->
 # Project Installation and run
 
 #### Specification
-> create a .env file, you will get the example value from .env.example file
+> create a .env file, you will get the example value from .sample.env file
 
 #### Installation
 > npm i
